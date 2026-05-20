@@ -6,6 +6,6 @@
 <footer class="text-center mt-4">
   <hr>
   <p class="mb-1">Dosen Pengampu: Pak Nasrul, S.Kom., M.Kom.</p>
-  <p class="mb-1">Nama: Mufarid Adnann | NIM: 0110125062 | Prodi: Sistem Informasi</p>
+  <p class="mb-1">Nama: Zalita Khansa Adilla | NIM: 0110125046 | Prodi: Sistem Informasi</p>
   <small class="text-muted">© 202 6 STT Terpadu Nurul Fikri</small>
 </footer>
